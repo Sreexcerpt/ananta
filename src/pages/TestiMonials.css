@@ -1,0 +1,187 @@
+.testimonial-name {
+    margin: -17px auto 0;
+    display: table;
+    width: auto;padding: 9px 35px;
+    border-radius: 12px;
+    text-align: center; 
+  }
+.owl-carousel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.owl-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.img-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+.img-container img {
+  width: 100%;
+}
+
+.testimonial-text {
+  margin-top: 20px;
+}
+
+.testimonial-name {
+  margin-top: 10px;
+}
+/* Add borders to the testimonial items */
+.testimonial-item {
+  border: 2px solid #000000; /* Adjust the color and thickness as needed */
+  border-radius: 2px; /* Add rounded corners if desired */
+  padding: 20px;
+ height: 440px;
+ margin-right: 0px;/* Add some padding to the items */
+}
+testimonial-item:hover {
+  border-color: black; /* Change to your desired hover color */
+}
+
+/* Remove border for the last item to avoid extra border */
+.owl-carousel .owl-item:last-child .testimonial-item {
+  border: none;
+}
+
+/* Add borders to the testimonial items */
+.testimonial-item {
+  border: 2px solid #000000; /* Adjust the color and thickness as needed */
+  border-radius: 2px; /* Add rounded corners if desired */
+  padding: 20px;
+ height: 470px;
+ margin-right: 0px;/* Add some padding to the items */
+}
+testimonial-item:hover {
+  border-color: black; /* Change to your desired hover color */
+}
+
+/* Remove border for the last item to avoid extra border */
+.owl-carousel .owl-item:last-child .testimonial-item {
+  border: none;
+}
+.learm_more_button {
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+  padding-block: 0.2rem;
+  padding-inline: 1.25rem;
+  background-color: #ffffff;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+  gap: 10px;
+  font-weight: bold;
+  border: 3px solid #ffffff4d;
+  outline: none;
+  overflow: hidden;
+  font-size: 15px;
+  cursor: pointer;
+  font-family: Open Sans,Sans Serif;
+}
+
+
+.learm_more_button:hover {
+  transform: scale(1.05);
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #000000;
+}
+
+.learm_more_button:hover .icon {
+  transform: translate(4px);
+}
+
+.learm_more_button:hover::before {
+  animation: shine 1.5s ease-out infinite;
+}
+
+.learm_more_button::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100%;
+  background-image: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0) 70%
+  );
+  top: 0;
+  left: -100px;
+  opacity: 0.6;
+}
+.learm_more_button1 {
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 10px 10px #24444f;
+  padding-block: 0.2rem;
+  padding-inline: 1.25rem;
+  background-color: transparent;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000000;
+  gap: 10px;
+  font-weight: bold;
+  border: 3px solid #ffffff4d;
+  outline: none;
+  overflow: hidden;
+  font-size: 15px;
+  cursor: pointer;
+  font-family: Open Sans,Sans Serif;
+  width: 250px;
+}
+
+
+.learm_more_button1:hover {
+  transform: scale(1.05);
+  border-color: #797979;
+  color: #797979;
+}
+
+.learm_more_button1:hover .icon {
+  transform: translate(4px);
+}
+
+.learm_more_button1:hover::before {
+  animation: shine 1.5s ease-out infinite;
+}
+
+.learm_more_button1::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100%;
+  background-image: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0) 70%
+  );
+  top: 0;
+  left: -100px;
+  opacity: 0.6;
+}
+
+@keyframes shine {
+  0% {
+    left: -100px;
+  }
+
+  60% {
+    left: 100%;
+  }
+
+  to {
+    left: 100%;
+  }
+}

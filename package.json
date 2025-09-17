@@ -1,0 +1,63 @@
+{
+  "name": "anantasaukhyamc",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.5.2",
+    "@fortawesome/fontawesome-svg-core": "^6.5.2",
+    "@fortawesome/free-brands-svg-icons": "^6.7.2",
+    "@fortawesome/free-solid-svg-icons": "^6.5.2",
+    "@fortawesome/react-fontawesome": "^0.2.2",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "jquery-ui-dist": "^1.13.2",
+    "normalize.css": "^8.0.1",
+    "react": "^18.2.0",
+    "react-animated-slider": "^1.1.4",
+    "react-datepicker": "^4.24.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.2.1",
+    "react-owl-carousel": "^2.3.3",
+    "react-responsive-carousel": "^3.2.23",
+    "react-router-dom": "^6.20.1",
+    "react-scripts": "5.0.1",
+    "react-slick": "^0.29.0",
+    "sass-loader": "^14.2.1",
+    "slick-carousel": "^1.8.1",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "purge-css:watch": "purgecss --config ./purgecss.config.js --output ./src/purged/ --watch",
+    "build:purge": "npm run build && npm run purge-css",
+    "purge-css:src": "purgecss --css './src/**/*.css' --content './src/**/*.{js,jsx,ts,tsx}' './public/index.html' --output ./src/purged/",
+    "purge-css:public": "purgecss --css './public/**/*.css' --content './src/**/*.{js,jsx,ts,tsx}' './public/**/*.html' --output ./public/purged/",
+    "purge-css:all": "npm run purge-css:src && npm run purge-css:public",
+    "purge-css": "node purgecss.js"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "purgecss": "^7.0.2",
+    "webpack-bundle-analyzer": "^4.10.2"
+  }
+}

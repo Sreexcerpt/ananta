@@ -1,0 +1,115 @@
+.logo-header{
+    margin-left: -160px;
+    margin-top: -10%;
+    width: 450px;
+
+}
+
+.nav2{
+    display: flex;
+    margin-left: 80px;
+}
+
+.logonav{
+    height: 80px;
+    width: 500px !important;
+    
+}
+  @media (max-width: 1280px) {
+    .box-navigation {
+      display: none;
+    }
+    .logo-header{
+        margin-left: -30px;
+        margin-top: -10%;
+        width: 220px;
+    }
+    .logonav{
+        height: 80px;
+        width: 200px !important;
+        
+    }
+    .nav2{
+        display: flex;
+        margin-left: -20px;
+        padding-top: 1.5% !important;
+    }
+  }
+  @media (max-width: 1024px) {
+    .box-navigation {
+      display: none;
+    }
+    .logo-header{
+        margin-left: 20%;
+        margin-top: -20px;
+        width: 600px;
+        height: auto;
+    }
+    .logonav{
+        height: 80px;
+        width: 200px !important;
+        
+    }
+    .nav2{
+        display: flex;
+        margin-left: -20px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .box-navigation {
+      display: none;
+    }
+    .logo-header{
+        margin-left: 50px;
+        margin-top: -20px;
+        width: 220px;
+        
+    }
+  }
+
+  @media only screen and (min-width: 780px) and (max-width: 1200px) {
+    .box-navigation {
+      display: none;
+    }
+    .logo-header{
+        margin-left: 20%;
+        margin-top: -20px;
+        width: 600px;
+        height: auto;
+    }
+    .logonav{
+        height: 80px;
+        width: 200px !important;
+        
+    }
+    .nav2{
+        display: flex;
+        margin-left: -20px;
+    }
+}
+
+
+
+.row1 {
+    display: flex;
+    flex-wrap: wrap;
+
+    width: 100%;
+    margin: 0 auto;
+}  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

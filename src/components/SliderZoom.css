@@ -1,0 +1,26 @@
+/* SliderZoom.css */
+
+@keyframes zoomInOut {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+  
+  .slider-content.zoom-effect {
+    animation: zoomInOut 6s infinite;
+  }
+  
+  .slider-content.zoom-effect > div {
+    transition: transform 6s;
+  }
+  
+  .slider-content.zoom-effect:hover > div {
+    transform: scale(1);
+  }
+  
